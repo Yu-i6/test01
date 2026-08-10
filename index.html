@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>雾山食集 · 当季风味</title>
+  <meta name="description" content="雾山食集，以当季食材呈现东方风味。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="雾山食集首页">
+        <span class="brand-mark">雾山</span>
+        <span>食集</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#story">关于我们</a>
+        <a href="#menu">当季菜单</a>
+        <a href="#space">餐厅空间</a>
+      </nav>
+      <a class="header-booking" href="#booking">预订餐桌 <span>↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div><div class="ridge ridge-one"></div><div class="ridge ridge-two"></div>
+          <div class="mist mist-one"></div><div class="mist mist-two"></div><div class="branch"></div>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">SEASONAL CHINESE KITCHEN · SHANGHAI</p>
+          <h1 id="hero-title">把山野的<br /><em>一口鲜</em>，端上桌。</h1>
+          <p class="hero-description">顺应时令，走访产地。我们用克制的烹饪，留住食材本来的丰盛与清甜。</p>
+          <a class="button button-light" href="#menu">探索本季菜单 <span>↓</span></a>
+        </div>
+        <p class="hero-side">OPEN DAILY · 11:30—22:30</p>
+        <div class="hero-note">夏 · 2026<br /><span>第八席</span></div>
+      </section>
+
+      <section class="intro" id="story">
+        <p class="section-number">01 / OUR TABLE</p>
+        <div class="intro-main">
+          <p class="eyebrow">为每一次相聚，留一盏灯</p>
+          <h2>愿你在这一桌热气里，<br />好好吃饭，好好说话。</h2>
+        </div>
+        <div class="intro-text">
+          <p>我们记得你爱喝的那一碗汤，也愿意为久别重逢多添一双筷子。无论是平常的一餐，还是值得庆祝的日子，愿雾山成为你想起“回家吃饭”时的那张桌子。</p>
+          <a class="text-link" href="#menu">看看今天吃什么 <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu">
+        <div class="menu-topline"><p class="section-number">02 / THIS SEASON</p><p>仲夏 · 岭南与江南</p></div>
+        <div class="menu-heading"><h2>本季<br /><em>风物</em></h2><p>一份菜单，十二种时令心意。<br />愿你在此，吃到土地与时间的回响。</p></div>
+        <div class="dish-grid">
+          <article class="dish dish-featured">
+            <div class="dish-image image-crab"><span>招牌</span></div>
+            <div class="dish-info"><p>01</p><h3>花雕熟醉六月黄</h3><p class="dish-en">MARINATED HAIRY CRAB</p><strong>¥ 128</strong></div>
+          </article>
+          <article class="dish">
+            <div class="dish-image image-fish"></div>
+            <div class="dish-info"><p>02</p><h3>紫苏脆鳞鲈鱼</h3><p class="dish-en">CRISPY BASS · PERILLA</p><strong>¥ 168</strong></div>
+          </article>
+          <article class="dish">
+            <div class="dish-image image-peach"></div>
+            <div class="dish-info"><p>03</p><h3>白桃米酿冰</h3><p class="dish-en">WHITE PEACH · RICE WINE</p><strong>¥ 58</strong></div>
+          </article>
+        </div>
+        <a class="button button-dark" href="#booking">查看完整菜单 <span>→</span></a>
+      </section>
+
+      <section class="quote-section">
+        <p class="quote-mark">“</p>
+        <blockquote>好吃，是对食材最大的尊重；<br />而分享，是一顿饭最好的结局。</blockquote>
+        <p class="quote-author">— 主厨 林见山</p>
+      </section>
+
+      <section class="space" id="space">
+        <div class="space-art"><div class="window-light"></div><div class="table"></div><div class="vase"></div><div class="chair chair-one"></div><div class="chair chair-two"></div></div>
+        <div class="space-copy"><p class="section-number">03 / THE SPACE</p><h2>在城市中央，<br />留一处<span>安静。</span></h2><p>木、石、纸与自然光。雾山希望让每一次相聚，都慢下来一点。</p><a class="text-link" href="#booking">查看到店指南 <span>→</span></a></div>
+      </section>
+
+      <section class="booking" id="booking">
+        <p class="eyebrow">MAKE A RESERVATION</p><h2>吃饭吗</h2>
+        <form id="booking-form" class="booking-form">
+          <label>用餐日期<input required type="date" id="date" /></label>
+          <label>用餐人数<select id="guests"><option>2 位</option><option>3 位</option><option>4 位</option><option>5 位及以上</option></select></label>
+          <button class="button button-light" type="submit">查询餐桌 <span>→</span></button>
+        </form>
+        <p class="form-message" id="form-message" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer><a class="brand" href="#top"><span class="brand-mark">雾山</span><span>食集</span></a><p>上海市静安区愚园路 1188 号 · 021 6288 0916</p><p>© 2026 WUSHAN TABLE</p></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
